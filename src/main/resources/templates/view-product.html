@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en" xmlns:th="http://www.thymeleaf.org" th:replace="base::Layout(~{:: section})">
+<head>
+    <meta charset="UTF-8">
+    <title>view-product</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+<section>
+    <div class="container py-5">
+
+        <div class="row">
+
+            <!-- Product Image -->
+            <div class="col-md-5">
+
+                <div class="card border-0 shadow-sm">
+                    <img src="img/products/laptop.jpg"
+                         class="img-fluid p-4"
+                         alt="Product Image">
+                </div>
+
+            </div>
+
+            <!-- Product Details -->
+            <div class="col-md-7">
+
+            <span class="badge bg-primary mb-2">
+                Electronics
+            </span>
+
+                <h2 class="fw-bold">
+                    HP Pavilion Laptop
+                </h2>
+
+                <div class="mb-3 text-warning fs-5">
+                    ★★★★☆ <span class="text-muted fs-6">(120 Reviews)</span>
+                </div>
+
+                <h3 class="text-success">
+                    ₹54,999
+                    <small class="text-decoration-line-through text-muted">
+                        ₹62,999
+                    </small>
+                </h3>
+
+                <p class="text-success fw-bold">
+                    In Stock
+                </p>
+
+                <hr>
+
+                <h5>Description</h5>
+
+                <p class="text-muted">
+                    HP Pavilion Laptop with Intel Core i5 Processor,
+                    16GB RAM, 512GB SSD and Full HD Display.
+                    Perfect for coding, office work and daily use.
+                </p>
+
+                <div class="row mb-3">
+
+                    <div class="col-md-4">
+                        <label class="form-label">
+                            Quantity
+                        </label>
+
+                        <input type="number"
+                               value="1"
+                               min="1"
+                               class="form-control">
+                    </div>
+
+                </div>
+
+                <div class="d-flex gap-3 mb-4">
+
+                    <button class="btn btn-primary btn-lg">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        Add To Cart
+                    </button>
+
+                    <button class="btn btn-success btn-lg">
+                        Buy Now
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Specifications -->
+        <div class="row mt-5">
+
+            <div class="col-md-12">
+
+                <div class="card shadow-sm">
+
+                    <div class="card-header bg-primary text-white">
+                        Product Specifications
+                    </div>
+
+                    <div class="card-body">
+
+                        <table class="table">
+
+                            <tr>
+                                <th>Brand</th>
+                                <td>HP</td>
+                            </tr>
+
+                            <tr>
+                                <th>Processor</th>
+                                <td>Intel Core i5</td>
+                            </tr>
+
+                            <tr>
+                                <th>RAM</th>
+                                <td>16 GB</td>
+                            </tr>
+
+                            <tr>
+                                <th>Storage</th>
+                                <td>512 GB SSD</td>
+                            </tr>
+
+                            <tr>
+                                <th>Display</th>
+                                <td>15.6" Full HD</td>
+                            </tr>
+
+                            <tr>
+                                <th>Operating System</th>
+                                <td>Windows 11</td>
+                            </tr>
+
+                        </table>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Related Products -->
+        <div class="mt-5">
+
+            <h3 class="mb-4">
+                Related Products
+            </h3>
+
+            <div class="row g-4">
+
+                <div class="col-md-3">
+                    <div class="card shadow-sm">
+                        <img src="img/products/laptop2.jpg"
+                             class="card-img-top">
+
+                        <div class="card-body">
+                            <h6>Dell Inspiron</h6>
+                            <p class="text-success mb-0">
+                                ₹49,999
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-3">
+                    <div class="card shadow-sm">
+                        <img src="img/products/laptop3.jpg"
+                             class="card-img-top">
+
+                        <div class="card-body">
+                            <h6>Lenovo ThinkBook</h6>
+                            <p class="text-success mb-0">
+                                ₹52,999
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>
